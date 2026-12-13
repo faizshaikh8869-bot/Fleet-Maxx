@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Fleet Maxx",
+    "slug": "fleet-maxx",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "fleetmaxx",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fleetindia.fleetmaxx"
+    },
+    "android": {
+      "package": "com.fleetindia.fleetmaxx",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    }
+  }
+}

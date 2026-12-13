@@ -1,0 +1,431 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fleet Maxx by Fleet India — Login &amp; Sign Up</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'fuel-amber': '#E5B94E',
+        'light-primary': '#004532',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#065F46',
+        'light-on-primary-container': '#8BD6B7',
+        'light-secondary': '#A73A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD651E',
+        'light-on-secondary-container': '#571A00',
+        'light-tertiary': '#652925',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#823F3A',
+        'light-on-tertiary-container': '#FFB4AD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#DAE5DE',
+        'light-on-surface-variant': '#3F4944',
+        'light-outline': '#6F7973',
+        'light-outline-variant': '#BEC9C2',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#8BD6B6',
+        'dark-primary': '#8BD6B6',
+        'dark-on-primary': '#003828',
+        'dark-primary-container': '#065F46',
+        'dark-on-primary-container': '#8BD6B7',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#F66018',
+        'dark-on-secondary-container': '#320C00',
+        'dark-tertiary': '#FFB3AC',
+        'dark-on-tertiary': '#571E1A',
+        'dark-tertiary-container': '#823F3A',
+        'dark-on-tertiary-container': '#FFB4AD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#3F4944',
+        'dark-on-surface-variant': '#BEC9C2',
+        'dark-outline': '#89938D',
+        'dark-outline-variant': '#3F4944',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#1B6B51',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Sora"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'button-press': '120ms',
+        'nav-elevate': '280ms',
+        'page-enter': '220ms',
+      },
+      transitionDelay: {
+        'button-press': '0ms',
+        'nav-elevate': '0ms',
+        'page-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'button-press': 'cubic-bezier(0.2, 0, 0, 1)',
+        'nav-elevate': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'page-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes authFadeRise {
+      0% {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-auth-rise {
+      animation: authFadeRise 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-auth-rise {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <!-- Mobile Auth Shell -->
+  <div class="relative mx-auto w-full max-w-md min-h-[884px] flex flex-col justify-between bg-light-surface px-page-margin py-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Brand Header -->
+    <header class="w-full flex items-center justify-between pt-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-11 h-11 rounded-lg bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_shipping</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface leading-tight">Fleet Maxx</span>
+          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">by Fleet India</span>
+        </div>
+      </div>
+
+      <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm">Fleet Portal</span>
+    </header>
+
+    <!-- Main Centered Auth Card -->
+    <main class="flex-1 flex flex-col justify-center py-gutter-lg gap-gutter-lg">
+
+      <!-- Segmented Login / Sign Up Switcher -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+        <div role="tablist" aria-label="Authentication mode" class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded-full bg-light-surface-container">
+          <button role="tab" type="button" id="tab-login" aria-selected="true" aria-controls="panel-login" tabindex="0" class="auth-tab-btn px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-button-press ease-button-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Login</span>
+          </button>
+          <button role="tab" type="button" id="tab-signup" aria-selected="false" aria-controls="panel-signup" tabindex="-1" class="auth-tab-btn px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant font-label text-label-lg transition-colors duration-button-press ease-button-press hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Sign Up</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Panel 1: Login -->
+      <section role="tabpanel" id="panel-login" aria-labelledby="tab-login" tabindex="0" class="w-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md shadow-sm animate-auth-rise">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">Sign in to your fleet</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Access live GPS tracking, fuel sensors, and vehicle alerts.</p>
+        </div>
+
+        <form id="login-form" class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Phone Number or Email</span>
+            <div class="relative">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-gutter-sm top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">person</span>
+              <input id="login-identifier" type="text" required placeholder="+91 98204 51290" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant pl-gutter-xl pr-gutter-sm py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Password</span>
+            <div class="relative">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-gutter-sm top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="login-password" type="password" required placeholder="Enter password" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant pl-gutter-xl pr-gutter-xl py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button type="button" data-toggle-password="login-password" aria-label="Toggle password visibility" class="toggle-pw-btn absolute right-gutter-sm top-1/2 -translate-y-1/2 text-light-on-surface-variant hover:text-light-primary rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+              <input type="checkbox" checked class="rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Keep me signed in</span>
+            </label>
+            <button id="forgot-password-btn" type="button" class="font-label text-label-md text-light-primary hover:underline rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-md">Forgot password?</span>
+            </button>
+          </div>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-button-press ease-button-press hover:bg-light-primary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Sign In</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </form>
+
+        <div class="flex items-center gap-gutter-sm">
+          <div class="flex-1 h-px bg-light-outline-variant"></div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">or</span>
+          <div class="flex-1 h-px bg-light-outline-variant"></div>
+        </div>
+
+        <button id="otp-login-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-surface-variant text-light-on-surface-variant font-label text-label-lg transition-transform duration-button-press ease-button-press hover:bg-light-surface-container-high active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">sms</span>
+          <span data-design-text-token="label-lg">Sign in with Mobile OTP</span>
+        </button>
+      </section>
+
+      <!-- Panel 2: Sign Up -->
+      <section role="tabpanel" id="panel-signup" aria-labelledby="tab-signup" tabindex="0" hidden class="w-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md shadow-sm">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">Create fleet account</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Register your transport company to start monitoring vehicles.</p>
+        </div>
+
+        <form id="signup-form" class="flex flex-col gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Full Name</span>
+            <input id="signup-name" type="text" required placeholder="Rajesh Sharma" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Company / Fleet Name</span>
+            <input id="signup-company" type="text" required placeholder="Sharma Logistics Pvt. Ltd." class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Phone Number</span>
+              <input id="signup-phone" type="tel" required placeholder="+91 98204 51290" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-sm font-mono text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Fleet Size</span>
+              <select id="signup-fleet-size" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-sm font-body text-body-md text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="1-10">1–10 Trucks</option>
+                <option value="11-50">11–50 Trucks</option>
+                <option value="50+">50+ Trucks</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Create Password</span>
+            <div class="relative">
+              <input id="signup-password" type="password" required placeholder="Minimum 8 characters" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant pl-gutter-sm pr-gutter-xl py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button type="button" data-toggle-password="signup-password" aria-label="Toggle signup password visibility" class="toggle-pw-btn absolute right-gutter-sm top-1/2 -translate-y-1/2 text-light-on-surface-variant hover:text-light-primary rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-button-press ease-button-press hover:bg-light-primary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Create Account</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Live Feedback Banner -->
+      <div id="auth-status-banner" role="status" hidden class="w-full rounded-xl bg-light-surface-variant border border-light-primary px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          <span id="auth-status-text" data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Signed in to Fleet Maxx</span>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full text-center pb-gutter-sm">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+        Secured by Fleet India Telematics · 256-bit Encrypted
+      </p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabLogin = document.getElementById('tab-login');
+      const tabSignup = document.getElementById('tab-signup');
+      const panelLogin = document.getElementById('panel-login');
+      const panelSignup = document.getElementById('panel-signup');
+      const statusBanner = document.getElementById('auth-status-banner');
+      const statusText = document.getElementById('auth-status-text');
+
+      function showStatus(msg) {
+        if (!statusBanner || !statusText) return;
+        statusText.textContent = msg;
+        statusBanner.hidden = false;
+      }
+
+      function switchAuthTab(mode) {
+        const isLogin = mode === 'login';
+        tabLogin.setAttribute('aria-selected', isLogin ? 'true' : 'false');
+        tabLogin.setAttribute('tabindex', isLogin ? '0' : '-1');
+        tabLogin.classList.toggle('bg-light-primary', isLogin);
+        tabLogin.classList.toggle('text-light-on-primary', isLogin);
+        tabLogin.classList.toggle('text-light-on-surface-variant', !isLogin);
+
+        tabSignup.setAttribute('aria-selected', !isLogin ? 'true' : 'false');
+        tabSignup.setAttribute('tabindex', !isLogin ? '0' : '-1');
+        tabSignup.classList.toggle('bg-light-primary', !isLogin);
+        tabSignup.classList.toggle('text-light-on-primary', !isLogin);
+        tabSignup.classList.toggle('text-light-on-surface-variant', isLogin);
+
+        panelLogin.hidden = !isLogin;
+        panelSignup.hidden = isLogin;
+
+        const activePanel = isLogin ? panelLogin : panelSignup;
+        activePanel.classList.remove('animate-auth-rise');
+        void activePanel.offsetWidth;
+        activePanel.classList.add('animate-auth-rise');
+
+        if (statusBanner) statusBanner.hidden = true;
+      }
+
+      if (tabLogin && tabSignup) {
+        tabLogin.addEventListener('click', () => switchAuthTab('login'));
+        tabSignup.addEventListener('click', () => switchAuthTab('signup'));
+      }
+
+      Array.from(document.querySelectorAll('.toggle-pw-btn')).forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const inputId = btn.getAttribute('data-toggle-password');
+          const input = document.getElementById(inputId);
+          const icon = btn.querySelector('.material-symbols-outlined');
+          if (!input) return;
+          const isHidden = input.type === 'password';
+          input.type = isHidden ? 'text' : 'password';
+          if (icon) icon.textContent = isHidden ? 'visibility_off' : 'visibility';
+        });
+      });
+
+      const loginForm = document.getElementById('login-form');
+      if (loginForm) {
+        loginForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const who = (document.getElementById('login-identifier')?.value || 'Rajesh Sharma').trim();
+          showStatus('Signed in as ' + who + ' — Fleet synced');
+        });
+      }
+
+      const signupForm = document.getElementById('signup-form');
+      if (signupForm) {
+        signupForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = (document.getElementById('signup-name')?.value || 'New Owner').trim();
+          showStatus('Account created for ' + name + ' — Ready to track');
+        });
+      }
+
+      const otpBtn = document.getElementById('otp-login-btn');
+      if (otpBtn) {
+        otpBtn.addEventListener('click', () => {
+          showStatus('4-digit OTP sent to your registered mobile number');
+        });
+      }
+
+      const forgotBtn = document.getElementById('forgot-password-btn');
+      if (forgotBtn) {
+        forgotBtn.addEventListener('click', () => {
+          showStatus('Password reset link sent to your fleet email');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
