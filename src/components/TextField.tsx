@@ -9,7 +9,7 @@ import {
   type StyleProp,
   type ViewStyle,
 } from 'react-native';
-import { colors, radii, sizes, spacing, typographyMobile } from '@/theme';
+import { colors, fonts, radii, sizes, spacing, typographyMobile } from '@/theme';
 import { Icon, type IconName } from './Icon';
 
 type TextFieldProps = {
@@ -161,7 +161,7 @@ const styles = StyleSheet.create({
     ...typographyMobile.bodyMd,
   },
   inputMono: {
-    fontFamily: 'GeistMono',
+    fontFamily: fonts.mono,
   },
   inputLeading: {
     paddingLeft: spacing.xs,

@@ -33,7 +33,7 @@ export function StatTile({ icon, value, label, tone = 'neutral', style }: StatTi
           : colors.muted;
   return (
     <View style={[styles.tile, { backgroundColor: boxBg }, style]} accessibilityLabel={`${label}: ${value}`}>
-      <View style={[styles.iconCircle, { backgroundColor: palette.tileBg }]}>
+      <View style={styles.iconCircle}>
         <Icon name={icon} size={18} color={palette.icon} />
       </View>
       <View style={styles.texts}>
@@ -60,6 +60,7 @@ const styles = StyleSheet.create({
     width: sizes.iconTile,
     height: sizes.iconTile,
     borderRadius: radii.pill,
+    backgroundColor: colors.surface,
     alignItems: 'center',
     justifyContent: 'center',
   },

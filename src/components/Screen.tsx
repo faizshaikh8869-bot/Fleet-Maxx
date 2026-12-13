@@ -43,7 +43,7 @@ const styles = StyleSheet.create({
   },
   scrollContent: {
     paddingHorizontal: layout.pageMargin,
-    paddingTop: spacing.md,
+    paddingTop: spacing.lg,
     paddingBottom: layout.tabBarContentBottom,
     gap: spacing.xl,
   },

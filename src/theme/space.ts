@@ -27,7 +27,7 @@ export const sizes = {
   tabIconActive: 48,
   iconTile: 32,
   vehicleIconTile: 36,
-  logoTile: 44,
+  logoTile: 40,
 } as const;
 
 export const shadows = {

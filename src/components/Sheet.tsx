@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { Animated, Modal, Pressable, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, Animated, Modal, Pressable, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { colors, motion, radii, shadows, spacing } from '@/theme';
 
@@ -16,12 +16,23 @@ export function Sheet({ visible, onClose, children, accessibilityLabel }: SheetP
 
   useEffect(() => {
     if (!visible) return;
-    translateY.setValue(420);
-    Animated.timing(translateY, {
-      toValue: 0,
-      duration: motion.slow,
-      useNativeDriver: true,
-    }).start();
+    let cancelled = false;
+    AccessibilityInfo.isReduceMotionEnabled().then((enabled) => {
+      if (cancelled) return;
+      if (enabled) {
+        translateY.setValue(0);
+        return;
+      }
+      translateY.setValue(420);
+      Animated.timing(translateY, {
+        toValue: 0,
+        duration: motion.slow,
+        useNativeDriver: true,
+      }).start();
+    });
+    return () => {
+      cancelled = true;
+    };
   }, [visible, translateY]);
 
   if (!visible) return null;

@@ -6,10 +6,6 @@
     "orientation": "portrait",
     "scheme": "fleetmaxx",
     "userInterfaceStyle": "light",
-    "splash": {
-      "backgroundColor": "#ffffff",
-      "resizeMode": "contain"
-    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.fleetindia.fleetmaxx"
@@ -23,6 +19,15 @@
     "web": {
       "bundler": "metro",
       "output": "static"
-    }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#ffffff",
+          "resizeMode": "contain"
+        }
+      ]
+    ]
   }
 }

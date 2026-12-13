@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import { colors, radii, spacing, tabular, typographyMobile, monoSm } from '@/theme';
+import { colors, layout, radii, spacing, tabular, typographyMobile, monoSm } from '@/theme';
 import { useAuth } from '@/context/AuthContext';
 import { BrandHeader } from '@/components/BrandHeader';
 import { Button } from '@/components/Button';
@@ -246,9 +246,11 @@ export function SettingsScreen() {
             textStyle={styles.signOutText}
           />
         </View>
-
-        <Toast message={toast ?? ''} visible={!!toast} />
       </Screen>
+
+      <View style={styles.toastWrap} pointerEvents="none">
+        <Toast message={toast ?? ''} visible={!!toast} />
+      </View>
 
       <Sheet visible={editVisible} onClose={() => setEditVisible(false)} accessibilityLabel="Edit Profile">
         <Text style={[typographyMobile.headingLg, styles.title]}>Edit Profile</Text>
@@ -391,5 +393,11 @@ const styles = StyleSheet.create({
   },
   sheetAction: {
     flex: 1,
+  },
+  toastWrap: {
+    position: 'absolute',
+    left: layout.pageMargin,
+    right: layout.pageMargin,
+    bottom: layout.tabBarHeight + spacing.lg,
   },
 });

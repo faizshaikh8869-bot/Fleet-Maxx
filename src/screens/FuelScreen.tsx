@@ -169,13 +169,13 @@ export function FuelScreen({ route, navigation }: FuelScreenProps) {
               <View style={[styles.analyticsBox, styles.boxMuted]}>
                 <Text style={[typographyMobile.labelSm, styles.muted]}>Avg Mileage</Text>
                 <Text style={[typographyMobile.headingMd, tabular, styles.accentValue]} numberOfLines={1}>
-                  4.2 km/L
+                  {selected.mileageKmL.toFixed(1)} km/L
                 </Text>
               </View>
               <View style={[styles.analyticsBox, styles.boxMuted]}>
                 <Text style={[typographyMobile.labelSm, styles.muted]}>Daily Burn</Text>
                 <Text style={[typographyMobile.headingMd, tabular, styles.title]} numberOfLines={1}>
-                  68 L
+                  {formatNumber(selected.dailyBurnL)} L
                 </Text>
               </View>
             </View>
@@ -186,12 +186,12 @@ export function FuelScreen({ route, navigation }: FuelScreenProps) {
           <Card style={styles.sectionCard}>
             <Text style={[typographyMobile.bodyStrong, styles.cardTitle]}>Recent Sensor Events</Text>
             <View style={styles.historyRow}>
-              <Text style={[typographyMobile.bodyMd, styles.title]}>Refuel at Pune Depot</Text>
-              <Text style={[monoSm, tabular, styles.accentValue]}>+120 L</Text>
+              <Text style={[typographyMobile.bodyMd, styles.title]}>Refuel at {selected.lastRefuelStation}</Text>
+              <Text style={[monoSm, tabular, styles.accentValue]}>+{formatNumber(selected.lastRefuelAmountL)} L</Text>
             </View>
             <View style={[styles.historyRow, styles.historyDivider]}>
               <Text style={[typographyMobile.bodyMd, styles.title]}>Sensor Calibration Sync</Text>
-              <Text style={[typographyMobile.labelSm, styles.muted]}>08:30 AM</Text>
+              <Text style={[typographyMobile.labelSm, styles.muted]}>{selected.calibratedAt}</Text>
             </View>
           </Card>
         )}
